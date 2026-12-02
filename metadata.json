@@ -1,8 +1,8 @@
 {
-  "name": "Coach Custom Assistant (Chat) - Ask Questions about Intro to Python",
+  "name": "AI Agent Lab Helper - Ask about the CS214 AI Agent Lab",
   "type": "helper",
   "properties": {
-    "user_type": "all", 
+    "user_type": "learner",
     "component": "all"
   }
 }
