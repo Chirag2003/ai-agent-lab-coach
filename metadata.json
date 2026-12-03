@@ -2,7 +2,7 @@
   "name": "AI Agent Lab Helper - Ask about the CS214 AI Agent Lab",
   "type": "helper",
   "properties": {
-    "user_type": "learner",
+    "user_type": "all",
     "component": "all"
   }
 }
